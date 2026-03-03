@@ -1,0 +1,173 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "padding": {
+      "top": 4
+    }
+  },
+  "display": {
+    "separator": "",
+    "key": {
+      "width": 14
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "key": "System",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "title",
+      "key": "├{icon} User",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "os",
+      "key": "├{icon} OS",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "kernel",
+      "key": "├{icon} Kernel",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "gpu",
+      "key": "├{icon} Graphics",
+      "keyColor": "yellow",
+      "format": "{driver}"
+    },
+    {
+      "type": "shell",
+      "key": "├{icon} Shell",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "packages",
+      "key": "├{icon} Packages",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "battery",
+      "key": "├{icon} Battery",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "uptime",
+      "key": "└{icon} Uptime",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "custom",
+      "key": "Hardware",
+      "keyColor": "green"
+    },
+    {
+      "type": "host",
+      "key": "├{icon} Host",
+      "format": "{2:48}", 
+      "keyColor": "green"
+    },
+    {
+      "type": "cpu",
+      "key": "├{icon} CPU",
+      "keyColor": "green"
+    },
+    {
+      "type": "gpu",
+      "key": "├{icon} GPU",
+      "keyColor": "green"
+    },
+    {
+      "type": "disk",
+      "key": "├{icon} Disk",
+      "keyColor": "green"
+    },
+    {
+      "type": "memory",
+      "key": "├{icon} RAM",
+      "keyColor": "green"
+    },
+    {
+      "type": "swap",
+      "key": "├{icon} Swap",
+      "keyColor": "green"
+    },
+    {
+      "type": "display",
+      "key": "└{icon} Display",
+      "keyColor": "green"
+    },
+    {
+      "type": "gamepad",
+      "key": "└{icon} Gamepad",
+      "keyColor": "green"
+    },
+    {
+      "type": "custom",
+      "key": "Software",
+      "keyColor": "blue"
+    },
+    {
+      "type": "de",
+      "key": "├{icon} DE",
+      "keyColor": "blue"
+    },
+    {
+      "type": "wm",
+      "key": "├{icon} WM",
+      "keyColor": "blue"
+    },
+    {
+      "type": "lm",
+      "key": "├{icon} LM",
+      "keyColor": "blue"
+    },
+    {
+      "type": "wmtheme",
+      "key": "├{icon} WM Theme",
+      "keyColor": "blue"
+    },
+    {
+      "type": "icons",
+      "key": "├{icon} Icons",
+      "keyColor": "blue"
+    },
+    {
+      "type": "terminal",
+      "key": "├{icon} Terminal",
+      "keyColor": "blue"
+    },
+    {
+      "type": "terminalFont",
+      "key": "├{icon} Font",
+      "keyColor": "blue"
+    },
+    {
+      "type": "wallpaper",
+      "key": "└{icon} Wallpaper",
+      "keyColor": "blue"
+    },
+    {
+      "type": "custom",
+      "key": "Media",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "sound",
+      "key": "├{icon} Output",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "media",
+      "key": "└{icon} Playing",
+      "keyColor": "cyan",
+      "format": "{player-name} - {title}"
+    },
+
+    "break",
+    "colors",
+    "break"
+  ]
+}

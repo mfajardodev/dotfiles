@@ -1,0 +1,19 @@
+# appearance
+theme = Catppuccin Mocha
+background-opacity = 0.9
+font-family = "FiraCode Nerd Font Mono"
+font-size = 12
+
+# macos-specific
+macos-titlebar-style = tabs
+macos-option-as-alt = true
+
+# window
+window-padding-x = 12
+
+# functionality
+copy-on-select = clipboard
+
+# autoupdate, uncomment for macOS
+#auto-update = check
+#auto-update-channel = stable
