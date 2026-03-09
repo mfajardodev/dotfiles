@@ -32,11 +32,6 @@
       "key": "├{icon} Kernel",
       "keyColor": "yellow"
     },
-    {
-      "type": "gpu",
-      "key": "├{icon} Graphics",
-      "keyColor": "yellow",
-      "format": "{driver}"
     },
     {
       "type": "shell",
@@ -142,11 +137,6 @@
     {
       "type": "terminalFont",
       "key": "├{icon} Font",
-      "keyColor": "blue"
-    },
-    {
-      "type": "wallpaper",
-      "key": "└{icon} Wallpaper",
       "keyColor": "blue"
     },
     {
