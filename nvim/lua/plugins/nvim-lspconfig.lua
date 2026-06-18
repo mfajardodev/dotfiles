@@ -25,6 +25,7 @@ return {
       -- add servers here
       ['lua-language-server'] = {}, -- Lua language server
       vtsls = {},
+      gopls = {}
     }
 
     local ensure_installed = vim.tbl_keys(servers or {})
