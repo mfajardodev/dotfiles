@@ -4,6 +4,7 @@ theme = "catppuccin_mocha"
 line-number = "relative"
 cursorline = true
 color-modes = true
+true-color = true
 
 [editor.cursor-shape]
 insert = "bar"
@@ -12,3 +13,9 @@ select = "underline"
 
 [editor.indent-guides]
 render = true
+
+[editor.soft-wrap]
+enable = true
+
+[editor.file-picker]
+hidden = false
